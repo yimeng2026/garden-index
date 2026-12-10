@@ -51,19 +51,25 @@
 | [garden-opt-baseline](https://github.com/yimeng2026/garden-opt-baseline) | K1 | 优化/RL 主张的预算对齐对照协议 | 千界花园 K 系 | success | 2026-12-10 | - |
 | [garden-sim2real](https://github.com/yimeng2026/garden-sim2real) | K3 | 仿真器保真度与 sim-to-real 差距量化协议 | 千界花园 K 系 | success | 2026-12-10 | - |
 
-## 生态（3）
+## 生态（6）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
+| [garden-cases](https://github.com/yimeng2026/garden-cases) | 生态 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、 | success | 2026-12-10 | - |
 | [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 生态 |  | success | 2026-12-02 | - |
 | [garden-index](https://github.com/yimeng2026/garden-index) | 生态 | auto-generated catalog | unknown | 2026-12-10 | - |
+| [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) | 生态 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座  | success | 2026-12-10 | - |
 | [garden-widgets](https://github.com/yimeng2026/garden-widgets) | 生态 |  | success | 2026-11-28 | - |
+| [garden-xai-falsify](https://github.com/yimeng2026/garden-xai-falsify) | 生态 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否 | success | 2026-12-10 | - |
 
 ## 生态与工具仓（非研究线）
 
+- [garden-cases](https://github.com/yimeng2026/garden-cases) — M2 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、根因与修复，公开教学 （CI=success）
 - [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) — Auditable offline-first reliability, world-state, evaluation（CI=success）
 - [garden-index](https://github.com/yimeng2026/garden-index) — 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog（CI=unknown）
+- [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) — M1 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座 | 千界花园 M 系（CI=success）
 - [garden-widgets](https://github.com/yimeng2026/garden-widgets) — Auditable research widgets, static evidence snapshots, and t（CI=success）
+- [garden-xai-falsify](https://github.com/yimeng2026/garden-xai-falsify) — M3 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定 | 千界花园 M（CI=success）
 
 ---
 

@@ -27,6 +27,15 @@
   "patent": "-"
  },
  {
+  "repo": "yimeng2026/garden-cases",
+  "code": "生态",
+  "series": "生态",
+  "description": "M2 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、根因与修复，公开教学 | 千界花园 M 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
   "repo": "yimeng2026/garden-claimcheck",
   "code": "I2",
   "series": "I",
@@ -180,6 +189,15 @@
   "patent": "-"
  },
  {
+  "repo": "yimeng2026/garden-pipeline",
+  "code": "生态",
+  "series": "生态",
+  "description": "M1 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座 | 千界花园 M 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
   "repo": "yimeng2026/garden-qsafe-edge",
   "code": "I3",
   "series": "I",
@@ -240,6 +258,15 @@
   "description": "Auditable research widgets, static evidence snapshots, and the headless BloomBloomGarden adapter.",
   "ci": "success",
   "pushed_at": "2026-11-28",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-xai-falsify",
+  "code": "生态",
+  "series": "生态",
+  "description": "M3 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定 | 千界花园 M 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
   "patent": "-"
  }
 ]
