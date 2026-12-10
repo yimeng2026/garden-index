@@ -1,0 +1,245 @@
+[
+ {
+  "repo": "yimeng2026/garden-archive-decision",
+  "code": "H11",
+  "series": "H",
+  "description": "H11 | 冷归档介质成本-可靠性决策模型",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-baserate",
+  "code": "J4",
+  "series": "J",
+  "description": "J4 | 基率平原检查器（SID-F8 机械化） | 千界花园 J 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-benchmark",
+  "code": "H2",
+  "series": "H",
+  "description": "H2 | 忆阻器仿真-实测对齐公开基准集",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-claimcheck",
+  "code": "I2",
+  "series": "I",
+  "description": "I2 | 引文-主张完整性核对器 | 千界花园 I 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-contamination",
+  "code": "K2",
+  "series": "K",
+  "description": "K2 | LLM 评测污染检查器 | 千界花园 K 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-ecosystem",
+  "code": "生态",
+  "series": "生态",
+  "description": "Auditable offline-first reliability, world-state, evaluation and research-evidence adapters for BloomBloomGarden",
+  "ci": "success",
+  "pushed_at": "2026-12-02",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-enclosure",
+  "code": "G1",
+  "series": "G",
+  "description": "G1 复合封装便携存储样机：合成热源法迭代热结构 + 分级跌落 + 数据哈希校验；含 HAMR 采购验证工作包",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-entropy-protocol",
+  "code": "H1",
+  "series": "H",
+  "description": "H1 | 忆阻器熵源/PUF 评估协议与判据（外协执行）",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-fcf",
+  "code": "J5",
+  "series": "J",
+  "description": "J5 | 可证伪声明格式（FCF）· 统一 schema | 千界花园 J 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-forecast-null",
+  "code": "J2",
+  "series": "J",
+  "description": "J2 | 预测类主张零模型协议 | 千界花园 J 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-gatekeeper",
+  "code": "H10",
+  "series": "H",
+  "description": "H10 | 代理模型五维验收自动化器",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-index",
+  "code": "生态",
+  "series": "生态",
+  "description": "千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog",
+  "ci": "unknown",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-leakcheck",
+  "code": "J3",
+  "series": "J",
+  "description": "J3 | 数据泄露检查器 | 千界花园 J 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-matfalsify",
+  "code": "I1",
+  "series": "I",
+  "description": "I1 | 材料假设证伪流水线（FLORA 模式的材料推广） | 千界花园 I 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-medfalsify",
+  "code": "J1",
+  "series": "J",
+  "description": "J1 | 医学主张证伪协议（FLORA 模式的医学推广） | 千界花园 J 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-memristor",
+  "code": "G3",
+  "series": "G",
+  "description": "G3 氧化物忆阻器模拟突触：形成窗口→统计状态数→保持与读干扰→STDP 判据与零对照→阵列串扰；仿真侧用 aihwkit/MemTorch 先行",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-meta-audit",
+  "code": "K4",
+  "series": "K",
+  "description": "K4 | 元审计调度器（审计其自我审计） | 千界花园 K 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-null-registry",
+  "code": "H9",
+  "series": "H",
+  "description": "H9 | 负结果与零模型公开登记库",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-nv-char",
+  "code": "G4",
+  "series": "G",
+  "description": "G4 NV 量子辅助表征：校准线→正向模型→伪影分离→不可测清单；为 G2/G3 提供测量服务",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-opt-baseline",
+  "code": "K1",
+  "series": "K",
+  "description": "K1 | 优化/RL 主张的预算对齐对照协议 | 千界花园 K 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-qsafe-edge",
+  "code": "I3",
+  "series": "I",
+  "description": "I3 | 量子安全边缘部署决策模型 | 千界花园 I 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-sim2real",
+  "code": "K3",
+  "series": "K",
+  "description": "K3 | 仿真器保真度与 sim-to-real 差距量化协议 | 千界花园 K 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-sindy-null",
+  "code": "I6",
+  "series": "I",
+  "description": "I6 | 符号回归（SINDy）的代理数据零模型对照协议 | 千界花园 I 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-stage-gate",
+  "code": "G0",
+  "series": "G",
+  "description": "G0 阶段门与数据纪律平台：预注册、阶段门评审、五态判定、append-only 台账——全部花园研究线的公共契约层",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-survey",
+  "code": "G5",
+  "series": "G",
+  "description": "G5 前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园研究线",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-vo2",
+  "code": "G2",
+  "series": "G",
+  "description": "G2 VO₂ 动态开关：电触发 vs 热触发三项判别；薄膜基线→器件→循环失效，逐段阶段门",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-widgets",
+  "code": "生态",
+  "series": "生态",
+  "description": "Auditable research widgets, static evidence snapshots, and the headless BloomBloomGarden adapter.",
+  "ci": "success",
+  "pushed_at": "2026-11-28",
+  "patent": "-"
+ }
+]

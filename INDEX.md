@@ -56,13 +56,13 @@
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
 | [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 生态 |  | success | 2026-12-02 | - |
-| [garden-index](https://github.com/yimeng2026/garden-index) | 生态 | auto-generated catalog | failure | 2026-12-10 | - |
+| [garden-index](https://github.com/yimeng2026/garden-index) | 生态 | auto-generated catalog | unknown | 2026-12-10 | - |
 | [garden-widgets](https://github.com/yimeng2026/garden-widgets) | 生态 |  | success | 2026-11-28 | - |
 
 ## 生态与工具仓（非研究线）
 
 - [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) — Auditable offline-first reliability, world-state, evaluation（CI=success）
-- [garden-index](https://github.com/yimeng2026/garden-index) — 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog（CI=failure）
+- [garden-index](https://github.com/yimeng2026/garden-index) — 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog（CI=unknown）
 - [garden-widgets](https://github.com/yimeng2026/garden-widgets) — Auditable research widgets, static evidence snapshots, and t（CI=success）
 
 ---
