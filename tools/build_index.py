@@ -6,10 +6,13 @@
 用法：python tools/build_index.py [--owner yimeng2026] [--out .]
 """
 import argparse
+import base64
 import json
 import os
+import re
 import sys
-import time
+import urllib.error
+import urllib.parse
 import urllib.request
 
 API = "https://api.github.com"
@@ -22,20 +25,22 @@ def _get(url, token=None):
     req = urllib.request.Request(url, headers={"User-Agent": "garden-index",
                                                **({"Authorization": "Bearer " + token}
                                                   if token else {})})
-    for i in range(8):
+    last = None
+    for i in range(14):
         try:
-            import urllib.error
             r = urllib.request.urlopen(req, timeout=90)
             return json.loads(r.read())
         except urllib.error.HTTPError as e:
-            if e.code in (403, 429) or e.code >= 500:
-                import time as t
-                t.sleep(5)
-                continue
-            raise
-        except Exception:
+            if e.code == 404:
+                return None
+            last = "HTTP %d" % e.code
             import time as t
             t.sleep(5)
+        except Exception as e:
+            last = "%s: %s" % (type(e).__name__, str(e)[:60])
+            import time as t
+            t.sleep(5)
+    raise SystemExit("network failed after retries (%s): %s" % (last, req.full_url))
     raise SystemExit("network failed: %s" % url)
 
 
@@ -57,14 +62,14 @@ def main():
     repos.sort(key=lambda r: r["name"])
 
     rows = []
+    code_re = re.compile(r"^([GHIJK])(\d+)\b")
     for r in repos:
         desc = r.get("description") or ""
-        code = ""
-        if " | " in desc:
-            head = desc.split(" | ")[0].strip()
-            if len(head) <= 3 and head[:1] in "GHIJK":
-                code = head
+        m = code_re.match(desc)
+        code = m.group(0) if m else ""
         series = code[:1] if code else "生态"
+        title = desc.split(" | ", 1)[1] if " | " in desc else desc
+        title = re.sub(r"\s*\|\s*千界花园\s*\S*\s*$", "", title)
         # CI 最近结论（公开仓库的 check-runs）
         sha_r = _get("%s/repos/%s/%s/git/ref/heads/%s" % (API, a.owner, r["name"],
                                                           r["default_branch"]), a.token)
@@ -83,10 +88,12 @@ def main():
         for cand in ["patents/专利模板说明.md", "patents/不立专利说明.md"]:
             t = _get("%s/repos/%s/%s/contents/%s" % (API, a.owner, r["name"],
                                                      urllib.parse.quote(cand, safe="")), a.token)
+            if t is None:
+                continue
             try:
                 import base64
                 txt = base64.b64decode(t.get("content", "") or "").decode("utf-8", "replace")
-                for line in txt.split("\n"):
+                for line in txt.split("\\n"):
                     if line.startswith("**判定"):
                         patent = line.replace("**", "").replace("判定：", "")[:40]
                         break
@@ -127,8 +134,7 @@ def main():
               "the patent drafts under `patents/` are **open templates** anyone may use for "
               "their own patent applications — this account files no patents and claims no rights.",
               "", "重建：`python tools/build_index.py --owner %s --out .`" % a.owner, ""]
-    open(os.path.join(a.out, "INDEX.md"), "w", encoding="utf-8", newline="
-").write(
+    open(os.path.join(a.out, "INDEX.md"), "w", encoding="utf-8", newline="\n").write(
         "\n".join(lines).replace("\\n", "\n"))
     jp = os.path.join(a.out, "index.json")
     json.dump(rows, open(jp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
