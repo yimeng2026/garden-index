@@ -9,6 +9,15 @@
   "patent": "-"
  },
  {
+  "repo": "yimeng2026/garden-audit-live",
+  "code": "生态",
+  "series": "生态",
+  "description": "N3 | 公开文献主张审计试点 | 千界花园 N 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
   "repo": "yimeng2026/garden-baserate",
   "code": "J4",
   "series": "J",
@@ -54,6 +63,24 @@
   "patent": "-"
  },
  {
+  "repo": "yimeng2026/garden-crosswalk",
+  "code": "生态",
+  "series": "生态",
+  "description": "跨线映射表：数据/判据/失效模式/契约在 27 条线之间的精确对应关系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-demo",
+  "code": "生态",
+  "series": "生态",
+  "description": "端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
   "repo": "yimeng2026/garden-ecosystem",
   "code": "生态",
   "series": "生态",
@@ -85,6 +112,15 @@
   "code": "J5",
   "series": "J",
   "description": "J5 | 可证伪声明格式（FCF）· 统一 schema | 千界花园 J 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-feasibility",
+  "code": "生态",
+  "series": "生态",
+  "description": "N1 | 24 条线可行性评分矩阵 | 千界花园 N 系",
   "ci": "success",
   "pushed_at": "2026-12-10",
   "patent": "-"
@@ -180,6 +216,15 @@
   "patent": "-"
  },
  {
+  "repo": "yimeng2026/garden-opendata-test",
+  "code": "生态",
+  "series": "生态",
+  "description": "N2 | 公开数据零模型实测 | 千界花园 N 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
   "repo": "yimeng2026/garden-opt-baseline",
   "code": "K1",
   "series": "K",
@@ -238,6 +283,15 @@
   "code": "G5",
   "series": "G",
   "description": "G5 前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园研究线",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-templates",
+  "code": "生态",
+  "series": "生态",
+  "description": "领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板",
   "ci": "success",
   "pushed_at": "2026-12-10",
   "patent": "-"
