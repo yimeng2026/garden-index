@@ -108,6 +108,15 @@
   "patent": "-"
  },
  {
+  "repo": "yimeng2026/garden-evidence-chain",
+  "code": "生态",
+  "series": "生态",
+  "description": "花园证据链：DOI/commit/CI/issue 的机器可验证登记",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
   "repo": "yimeng2026/garden-fcf",
   "code": "J5",
   "series": "J",
@@ -149,7 +158,7 @@
   "series": "生态",
   "description": "千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog",
   "ci": "unknown",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-11",
   "patent": "-"
  },
  {
@@ -247,6 +256,24 @@
   "code": "I3",
   "series": "I",
   "description": "I3 | 量子安全边缘部署决策模型 | 千界花园 I 系",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-registry",
+  "code": "生态",
+  "series": "生态",
+  "description": "花园自身运营登记：34 仓状态机、依赖需求、可开工判定",
+  "ci": "success",
+  "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-self-audit",
+  "code": "生态",
+  "series": "生态",
+  "description": "花园自我审计（dogfooding）：用 J1/J4 协议审计花园自身公开主张",
   "ci": "success",
   "pushed_at": "2026-12-10",
   "patent": "-"
