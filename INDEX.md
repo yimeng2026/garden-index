@@ -57,7 +57,7 @@
 |---|---|---|---|---|---|
 | [garden-audit-live](https://github.com/yimeng2026/garden-audit-live) | 生态 | 公开文献主张审计试点 | 千界花园 N 系 | success | 2026-12-10 | - |
 | [garden-cases](https://github.com/yimeng2026/garden-cases) | 生态 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、 | success | 2026-12-10 | - |
-| [garden-crosswalk](https://github.com/yimeng2026/garden-crosswalk) | 生态 |  | success | 2026-12-10 | - |
+| [garden-crosswalk](https://github.com/yimeng2026/garden-crosswalk) | 生态 |  | success | 2026-12-11 | - |
 | [garden-demo](https://github.com/yimeng2026/garden-demo) | 生态 |  | success | 2026-12-10 | - |
 | [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 生态 |  | success | 2026-12-02 | - |
 | [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) | 生态 |  | success | 2026-12-10 | - |
