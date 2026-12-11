@@ -14,3 +14,7 @@ python tools/build_index.py --owner yimeng2026 --out .
 ```
 
 CI 每周自动重建并提交（公开数据，无需密钥）。
+
+---
+
+**花园运营层**：[状态登记](https://github.com/yimeng2026/garden-registry) · [证据链](https://github.com/yimeng2026/garden-evidence-chain) · [自我审计](https://github.com/yimeng2026/garden-self-audit) · [总索引](https://github.com/yimeng2026/garden-index)
