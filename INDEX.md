@@ -55,19 +55,19 @@
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [garden-audit-live](https://github.com/yimeng2026/garden-audit-live) | 生态 | 公开文献主张审计试点 | 千界花园 N 系 | success | 2026-12-10 | - |
+| [garden-audit-live](https://github.com/yimeng2026/garden-audit-live) | 生态 | 公开文献主张审计试点 | 千界花园 N 系 | success | 2026-12-11 | - |
 | [garden-cases](https://github.com/yimeng2026/garden-cases) | 生态 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、 | success | 2026-12-10 | - |
 | [garden-crosswalk](https://github.com/yimeng2026/garden-crosswalk) | 生态 |  | success | 2026-12-11 | - |
-| [garden-demo](https://github.com/yimeng2026/garden-demo) | 生态 |  | success | 2026-12-10 | - |
+| [garden-demo](https://github.com/yimeng2026/garden-demo) | 生态 |  | success | 2026-12-11 | - |
 | [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 生态 |  | success | 2026-12-02 | - |
-| [garden-evidence-chain] **(archived)**(https://github.com/yimeng2026/garden-evidence-chain) | 生态 |  | success | 2026-12-10 | - |
-| [garden-feasibility](https://github.com/yimeng2026/garden-feasibility) | 生态 | 24 条线可行性评分矩阵 | 千界花园 N 系 | success | 2026-12-10 | - |
+| [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) | 生态 |  | success | 2026-12-10 | - |
+| [garden-feasibility](https://github.com/yimeng2026/garden-feasibility) | 生态 | 24 条线可行性评分矩阵 | 千界花园 N 系 | success | 2026-12-11 | - |
 | [garden-index](https://github.com/yimeng2026/garden-index) | 生态 | auto-generated catalog | unknown | 2026-12-11 | - |
-| [garden-opendata-test](https://github.com/yimeng2026/garden-opendata-test) | 生态 | 公开数据零模型实测 | 千界花园 N 系 | success | 2026-12-10 | - |
+| [garden-opendata-test](https://github.com/yimeng2026/garden-opendata-test) | 生态 | 公开数据零模型实测 | 千界花园 N 系 | success | 2026-12-11 | - |
 | [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) | 生态 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座  | success | 2026-12-10 | - |
-| [garden-registry](https://github.com/yimeng2026/garden-registry) | 生态 |  | success | 2026-12-10 | - |
-| [garden-self-audit] **(archived)**(https://github.com/yimeng2026/garden-self-audit) | 生态 |  | success | 2026-12-10 | - |
-| [garden-templates](https://github.com/yimeng2026/garden-templates) | 生态 |  | success | 2026-12-10 | - |
+| [garden-registry](https://github.com/yimeng2026/garden-registry) | 生态 |  | success | 2026-12-11 | - |
+| [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) | 生态 |  | success | 2026-12-11 | - |
+| [garden-templates](https://github.com/yimeng2026/garden-templates) | 生态 |  | success | 2026-12-11 | - |
 | [garden-widgets](https://github.com/yimeng2026/garden-widgets) | 生态 |  | success | 2026-11-28 | - |
 | [garden-xai-falsify](https://github.com/yimeng2026/garden-xai-falsify) | 生态 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否 | success | 2026-12-10 | - |
 
@@ -78,13 +78,13 @@
 - [garden-crosswalk](https://github.com/yimeng2026/garden-crosswalk) — 跨线映射表：数据/判据/失效模式/契约在 27 条线之间的精确对应关系（CI=success）
 - [garden-demo](https://github.com/yimeng2026/garden-demo) — 端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计（CI=success）
 - [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) — Auditable offline-first reliability, world-state, evaluation（CI=success）
-- [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) — 花园证据链：DOI/commit/CI/issue 的机器可验证登记（CI=success）
+- [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=success）
 - [garden-feasibility](https://github.com/yimeng2026/garden-feasibility) — N1 | 24 条线可行性评分矩阵 | 千界花园 N 系（CI=success）
 - [garden-index](https://github.com/yimeng2026/garden-index) — 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog（CI=unknown）
 - [garden-opendata-test](https://github.com/yimeng2026/garden-opendata-test) — N2 | 公开数据零模型实测 | 千界花园 N 系（CI=success）
 - [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) — M1 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座 | 千界花园 M 系（CI=success）
 - [garden-registry](https://github.com/yimeng2026/garden-registry) — 花园自身运营登记：34 仓状态机、依赖需求、可开工判定（CI=success）
-- [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) — 花园自我审计（dogfooding）：用 J1/J4 协议审计花园自身公开主张（CI=success）
+- [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=success）
 - [garden-templates](https://github.com/yimeng2026/garden-templates) — 领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板（CI=success）
 - [garden-widgets](https://github.com/yimeng2026/garden-widgets) — Auditable research widgets, static evidence snapshots, and t（CI=success）
 - [garden-xai-falsify](https://github.com/yimeng2026/garden-xai-falsify) — M3 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定 | 千界花园 M（CI=success）
