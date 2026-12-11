@@ -21,7 +21,7 @@
 | [garden-benchmark](https://github.com/yimeng2026/garden-benchmark) | H2 | 忆阻器仿真-实测对齐公开基准集 | success | 2026-12-10 | - |
 | [garden-entropy-protocol](https://github.com/yimeng2026/garden-entropy-protocol) | H1 | 忆阻器熵源/PUF 评估协议与判据（外协执行） | success | 2026-12-10 | - |
 | [garden-gatekeeper](https://github.com/yimeng2026/garden-gatekeeper) | H10 | 代理模型五维验收自动化器 | success | 2026-12-10 | - |
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | H9 | 负结果与零模型公开登记库 | success | 2026-12-10 | - |
+| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | H9 | 负结果与零模型公开登记库 | failure | 2026-12-11 | - |
 
 ## I 系 · 领域推广线（4）
 
@@ -51,12 +51,19 @@
 | [garden-opt-baseline](https://github.com/yimeng2026/garden-opt-baseline) | K1 | 优化/RL 主张的预算对齐对照协议 | 千界花园 K 系 | success | 2026-12-10 | - |
 | [garden-sim2real](https://github.com/yimeng2026/garden-sim2real) | K3 | 仿真器保真度与 sim-to-real 差距量化协议 | 千界花园 K 系 | success | 2026-12-10 | - |
 
-## 生态（16）
+## 生态（37）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
+| [FLORA](https://github.com/yimeng2026/FLORA) | 生态 |  | unknown | 2026-12-03 | - |
+| [PFE](https://github.com/yimeng2026/PFE) | 生态 |  | failure | 2026-11-28 | - |
+| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 生态 |  | failure | 2026-12-11 | - |
+| [ai-capsule](https://github.com/yimeng2026/ai-capsule) | 生态 |  | unknown | 2026-12-11 | - |
+| [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) | 生态 |  | success | 2026-12-11 | - |
+| [flora-vcell-audit](https://github.com/yimeng2026/flora-vcell-audit) | 生态 |  | unknown | 2026-12-11 | - |
+| [frontier-breakthrough](https://github.com/yimeng2026/frontier-breakthrough) | 生态 |  | failure | 2026-11-28 | - |
 | [garden-audit-live](https://github.com/yimeng2026/garden-audit-live) | 生态 | 公开文献主张审计试点 | 千界花园 N 系 | success | 2026-12-11 | - |
-| [garden-cases](https://github.com/yimeng2026/garden-cases) | 生态 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、 | success | 2026-12-10 | - |
+| [garden-cases](https://github.com/yimeng2026/garden-cases) | 生态 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、 | success | 2026-12-11 | - |
 | [garden-crosswalk](https://github.com/yimeng2026/garden-crosswalk) | 生态 |  | success | 2026-12-11 | - |
 | [garden-demo](https://github.com/yimeng2026/garden-demo) | 生态 |  | success | 2026-12-11 | - |
 | [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 生态 |  | success | 2026-12-02 | - |
@@ -71,9 +78,30 @@
 | [garden-templates](https://github.com/yimeng2026/garden-templates) | 生态 |  | success | 2026-12-11 | - |
 | [garden-widgets](https://github.com/yimeng2026/garden-widgets) | 生态 |  | success | 2026-11-28 | - |
 | [garden-xai-falsify](https://github.com/yimeng2026/garden-xai-falsify) | 生态 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否 | success | 2026-12-10 | - |
+| [node-chwirut-holdout](https://github.com/yimeng2026/node-chwirut-holdout) | 生态 |  | unknown | 2026-12-03 | - |
+| [node-fatigue-surrogate](https://github.com/yimeng2026/node-fatigue-surrogate) | 生态 |  | unknown | 2026-12-03 | - |
+| [observer-method-gardener](https://github.com/yimeng2026/observer-method-gardener) | 生态 |  | unknown | 2026-11-28 | - |
+| [scale-origination-killtest](https://github.com/yimeng2026/scale-origination-killtest) | 生态 |  | unknown | 2026-12-11 | - |
+| [sylva-cnf-theory](https://github.com/yimeng2026/sylva-cnf-theory) | 生态 |  | unknown | 2026-12-02 | - |
+| [sylva-ctia](https://github.com/yimeng2026/sylva-ctia) | 生态 |  | unknown | 2026-12-11 | - |
+| [sylva-papers](https://github.com/yimeng2026/sylva-papers) | 生态 |  | unknown | 2026-12-02 | - |
+| [sylva-proven-corpus](https://github.com/yimeng2026/sylva-proven-corpus) | 生态 |  | unknown | 2026-12-02 | - |
+| [sylva-sfra](https://github.com/yimeng2026/sylva-sfra) | 生态 |  | unknown | 2026-12-11 | - |
+| [sylva-sva](https://github.com/yimeng2026/sylva-sva) | 生态 |  | unknown | 2026-12-11 | - |
+| [sylva-vea](https://github.com/yimeng2026/sylva-vea) | 生态 |  | unknown | 2026-12-11 | - |
+| [toe-verification](https://github.com/yimeng2026/toe-verification) | 生态 |  | unknown | 2026-12-02 | - |
+| [urban-rural-cluster-sim](https://github.com/yimeng2026/urban-rural-cluster-sim) | 生态 |  | success | 2026-12-11 | - |
+| [yimeng2026](https://github.com/yimeng2026/yimeng2026) | 生态 |  | unknown | 2026-12-11 | - |
 
 ## 生态与工具仓（非研究线）
 
+- [FLORA](https://github.com/yimeng2026/FLORA) — FLORA · Language-Prior Guided Biomolecular Sampling (LPG-BS)（CI=unknown）
+- [PFE](https://github.com/yimeng2026/PFE) — PFE（Precision Fitting Engineering，精密拟合工程）是 TOE-SYLVA 中为代理模型（（CI=failure）
+- [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) — 可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。（CI=failure）
+- [ai-capsule](https://github.com/yimeng2026/ai-capsule) — AI 产物复现胶囊：把生成配方、事实源、判据锚点与产物哈希封成可验证、可重放的交付件（CI=unknown）
+- [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) — 千界花园（BloomBloomGarden）：Kimi 驱动的无界面研究工程控制系统，提供 Next.js 研究 API（CI=success）
+- [flora-vcell-audit](https://github.com/yimeng2026/flora-vcell-audit) — VCIA: falsifiable third-party audit of virtual-cell models (（CI=unknown）
+- [frontier-breakthrough](https://github.com/yimeng2026/frontier-breakthrough) — 前沿共生计划：全球 AI for Science 项目目录、证据分级、互补协作与可复现验证。（CI=failure）
 - [garden-audit-live](https://github.com/yimeng2026/garden-audit-live) — N3 | 公开文献主张审计试点 | 千界花园 N 系（CI=success）
 - [garden-cases](https://github.com/yimeng2026/garden-cases) — M2 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、根因与修复，公开教学 （CI=success）
 - [garden-crosswalk](https://github.com/yimeng2026/garden-crosswalk) — 跨线映射表：数据/判据/失效模式/契约在 27 条线之间的精确对应关系（CI=success）
@@ -90,6 +118,20 @@
 - [garden-templates](https://github.com/yimeng2026/garden-templates) — 领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板（CI=success）
 - [garden-widgets](https://github.com/yimeng2026/garden-widgets) — Auditable research widgets, static evidence snapshots, and t（CI=success）
 - [garden-xai-falsify](https://github.com/yimeng2026/garden-xai-falsify) — M3 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定 | 千界花园 M（CI=success）
+- [node-chwirut-holdout](https://github.com/yimeng2026/node-chwirut-holdout) — 生态L2真数据金标准节点：NIST Chwirut2 留出协议的独立stdlib复现（双通道+负对照+拟前冻结）（CI=unknown）
+- [node-fatigue-surrogate](https://github.com/yimeng2026/node-fatigue-surrogate) — SID v2 生态首个 L2 工程域金标准节点：结构疲劳寿命 surrogate 的可复算验证（拟合/留出复算/负对照/（CI=unknown）
+- [observer-method-gardener](https://github.com/yimeng2026/observer-method-gardener) — Source-aware method cards and evidence-boundary tests for th（CI=unknown）
+- [scale-origination-killtest](https://github.com/yimeng2026/scale-origination-killtest) — 窄可证伪 pilot：把 TOE-SYLVA framework/09 的 M_W“涌现推导”判成拟合（Lean 无公理（CI=unknown）
+- [sylva-cnf-theory](https://github.com/yimeng2026/sylva-cnf-theory) — TOE-SYLVA 拆分：CNF/质空论思辨理论 corpus（量子引力/GUT/SUSY/暗部门 + CNF 跨域应用（CI=unknown）
+- [sylva-ctia](https://github.com/yimeng2026/sylva-ctia) — CTIA - Clinical Trial Integrity Audit: falsifiable, confound（CI=unknown）
+- [sylva-papers](https://github.com/yimeng2026/sylva-papers) — TOE-SYLVA 拆分：论文/投稿/审计 corpus + papers<->Lean 血缘登记。（CI=unknown）
+- [sylva-proven-corpus](https://github.com/yimeng2026/sylva-proven-corpus) — TOE-SYLVA 拆分：28.8 万 SYLVA_Proven* 批量平凡定理语料 + 生成器源码，作反向蒸馏/压力测（CI=unknown）
+- [sylva-sfra](https://github.com/yimeng2026/sylva-sfra) — SFRA - Statistical Forensics Reliability Audit: falsifiable （CI=unknown）
+- [sylva-sva](https://github.com/yimeng2026/sylva-sva) — SVA - Splicing Variant Audit: falsifiable third-party audit （CI=unknown）
+- [sylva-vea](https://github.com/yimeng2026/sylva-vea) — VEA - Variant Effect Audit: falsifiable third-party audit of（CI=unknown）
+- [toe-verification](https://github.com/yimeng2026/toe-verification) — TOE-SYLVA 拆分：真实证明率仪表盘 / 血缘校验 / 诚实审计 / 数值验证工具集（零依赖）。（CI=unknown）
+- [urban-rural-cluster-sim](https://github.com/yimeng2026/urban-rural-cluster-sim) — 城乡发展模式层级组合与城市群动态仿真：模型 + 全网实证验证与阈值修正（Myrdal-Hirschman / 新安江 /（CI=success）
+- [yimeng2026](https://github.com/yimeng2026/yimeng2026) — 一梦的研究门户：TOE-SYLVA → PFE 理论线，BloomBloomGarden 工程线与卫星仓索引、在线入口与（CI=unknown）
 
 ---
 
