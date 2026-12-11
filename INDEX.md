@@ -60,13 +60,13 @@
 | [garden-crosswalk](https://github.com/yimeng2026/garden-crosswalk) | 生态 |  | success | 2026-12-11 | - |
 | [garden-demo](https://github.com/yimeng2026/garden-demo) | 生态 |  | success | 2026-12-10 | - |
 | [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 生态 |  | success | 2026-12-02 | - |
-| [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) | 生态 |  | success | 2026-12-10 | - |
+| [garden-evidence-chain] **(archived)**(https://github.com/yimeng2026/garden-evidence-chain) | 生态 |  | success | 2026-12-10 | - |
 | [garden-feasibility](https://github.com/yimeng2026/garden-feasibility) | 生态 | 24 条线可行性评分矩阵 | 千界花园 N 系 | success | 2026-12-10 | - |
 | [garden-index](https://github.com/yimeng2026/garden-index) | 生态 | auto-generated catalog | unknown | 2026-12-11 | - |
 | [garden-opendata-test](https://github.com/yimeng2026/garden-opendata-test) | 生态 | 公开数据零模型实测 | 千界花园 N 系 | success | 2026-12-10 | - |
 | [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) | 生态 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座  | success | 2026-12-10 | - |
 | [garden-registry](https://github.com/yimeng2026/garden-registry) | 生态 |  | success | 2026-12-10 | - |
-| [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) | 生态 |  | success | 2026-12-10 | - |
+| [garden-self-audit] **(archived)**(https://github.com/yimeng2026/garden-self-audit) | 生态 |  | success | 2026-12-10 | - |
 | [garden-templates](https://github.com/yimeng2026/garden-templates) | 生态 |  | success | 2026-12-10 | - |
 | [garden-widgets](https://github.com/yimeng2026/garden-widgets) | 生态 |  | success | 2026-11-28 | - |
 | [garden-xai-falsify](https://github.com/yimeng2026/garden-xai-falsify) | 生态 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否 | success | 2026-12-10 | - |
