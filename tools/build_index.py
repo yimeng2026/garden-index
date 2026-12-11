@@ -58,7 +58,19 @@ def main():
         if len(batch) < 100:
             break
         page += 1
+    repos_all = list(repos)
     repos = [r for r in repos if r["name"].startswith("garden")]
+    # 家族发现：除 garden* 前缀外，纳入带 qianjie-garden 主题的协作仓
+    # （TOE-SYLVA 拆分、flora-vcell-audit、urban-rural-cluster-sim、ai-capsule、node-*、PFE 等），
+    # 防止总目录漏收家族仓导致各仓自说自话。
+    def _in_family(r):
+        try:
+            t = _get("%s/repos/%s/%s/topics" % (API, a.owner, r["name"]), a.token)
+            return "qianjie-garden" in (t or {}).get("names", [])
+        except Exception:
+            return False
+    extra = [r for r in repos_all if r["name"] not in {x["name"] for x in repos} and _in_family(r)]
+    repos += extra
     repos.sort(key=lambda r: r["name"])
 
     rows = []
