@@ -288,6 +288,15 @@
   "patent": "-"
  },
  {
+  "repo": "yimeng2026/garden-simulator",
+  "code": "生态",
+  "series": "生态",
+  "description": "工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现结论",
+  "ci": "success",
+  "pushed_at": "2026-12-11",
+  "patent": "-"
+ },
+ {
   "repo": "yimeng2026/garden-sindy-null",
   "code": "I6",
   "series": "I",
