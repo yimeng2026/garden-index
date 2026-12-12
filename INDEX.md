@@ -21,7 +21,7 @@
 | [garden-benchmark](https://github.com/yimeng2026/garden-benchmark) | H2 | 忆阻器仿真-实测对齐公开基准集 | success | 2026-12-10 | - |
 | [garden-entropy-protocol](https://github.com/yimeng2026/garden-entropy-protocol) | H1 | 忆阻器熵源/PUF 评估协议与判据（外协执行） | success | 2026-12-10 | - |
 | [garden-gatekeeper](https://github.com/yimeng2026/garden-gatekeeper) | H10 | 代理模型五维验收自动化器 | success | 2026-12-10 | - |
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | H9 | 负结果与零模型公开登记库 | failure | 2026-12-11 | - |
+| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | H9 | 负结果与零模型公开登记库 | failure | 2026-12-12 | - |
 
 ## I 系 · 领域推广线（4）
 
@@ -52,21 +52,24 @@
 | [garden-opt-baseline](https://github.com/yimeng2026/garden-opt-baseline) | K1 | 优化/RL 主张的预算对齐对照协议 | 千界花园 K 系 | success | 2026-12-10 | - |
 | [garden-sim2real](https://github.com/yimeng2026/garden-sim2real) | K3 | 仿真器保真度与 sim-to-real 差距量化协议 | 千界花园 K 系 | success | 2026-12-10 | - |
 
-## 生态（37）
+## 生态（40）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
 | [FLORA](https://github.com/yimeng2026/FLORA) | 生态 |  | unknown | 2026-12-03 | - |
 | [PFE](https://github.com/yimeng2026/PFE) | 生态 |  | failure | 2026-11-28 | - |
-| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 生态 |  | failure | 2026-12-11 | - |
+| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 生态 |  | failure | 2026-12-12 | - |
 | [ai-capsule](https://github.com/yimeng2026/ai-capsule) | 生态 |  | unknown | 2026-12-11 | - |
+| [bloom-scores](https://github.com/yimeng2026/bloom-scores) | 生态 | 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另存）| 千界花园 | unknown | 2026-12-12 | - |
 | [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) | 生态 |  | success | 2026-12-11 | - |
 | [flora-vcell-audit](https://github.com/yimeng2026/flora-vcell-audit) | 生态 |  | unknown | 2026-12-11 | - |
 | [frontier-breakthrough](https://github.com/yimeng2026/frontier-breakthrough) | 生态 |  | failure | 2026-11-28 | - |
 | [garden-audit-live](https://github.com/yimeng2026/garden-audit-live) | 生态 | 公开文献主张审计试点 | 千界花园 N 系 | success | 2026-12-11 | - |
 | [garden-cases](https://github.com/yimeng2026/garden-cases) | 生态 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、 | success | 2026-12-11 | - |
+| [garden-cea](https://github.com/yimeng2026/garden-cea) | 生态 | 受控环境连续流生物制造迁移研究（平台总论+6领域迁移）| 千界花园 | unknown | 2026-12-12 | - |
 | [garden-crosswalk](https://github.com/yimeng2026/garden-crosswalk) | 生态 |  | success | 2026-12-11 | - |
 | [garden-demo](https://github.com/yimeng2026/garden-demo) | 生态 |  | success | 2026-12-11 | - |
+| [garden-device-briefs](https://github.com/yimeng2026/garden-device-briefs) | 生态 | 自供能器件专利交底书（公开模板，账号不持权）| 千界花园 | unknown | 2026-12-12 | - |
 | [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 生态 |  | success | 2026-12-02 | - |
 | [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) | 生态 |  | success | 2026-12-10 | - |
 | [garden-feasibility](https://github.com/yimeng2026/garden-feasibility) | 生态 | 24 条线可行性评分矩阵 | 千界花园 N 系 | success | 2026-12-11 | - |
@@ -100,13 +103,16 @@
 - [PFE](https://github.com/yimeng2026/PFE) — PFE（Precision Fitting Engineering，精密拟合工程）是 TOE-SYLVA 中为代理模型（（CI=failure）
 - [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) — 可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。（CI=failure）
 - [ai-capsule](https://github.com/yimeng2026/ai-capsule) — AI 产物复现胶囊：把生成配方、事实源、判据锚点与产物哈希封成可验证、可重放的交付件（CI=unknown）
+- [bloom-scores](https://github.com/yimeng2026/bloom-scores) — Bloom Scores | 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另存）| 千界花园（CI=unknown）
 - [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) — 千界花园（BloomBloomGarden）：Kimi 驱动的无界面研究工程控制系统，提供 Next.js 研究 API（CI=success）
 - [flora-vcell-audit](https://github.com/yimeng2026/flora-vcell-audit) — VCIA: falsifiable third-party audit of virtual-cell models (（CI=unknown）
 - [frontier-breakthrough](https://github.com/yimeng2026/frontier-breakthrough) — 前沿共生计划：全球 AI for Science 项目目录、证据分级、互补协作与可复现验证。（CI=failure）
 - [garden-audit-live](https://github.com/yimeng2026/garden-audit-live) — N3 | 公开文献主张审计试点 | 千界花园 N 系（CI=success）
 - [garden-cases](https://github.com/yimeng2026/garden-cases) — M2 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、根因与修复，公开教学 （CI=success）
+- [garden-cea](https://github.com/yimeng2026/garden-cea) — CEA | 受控环境连续流生物制造迁移研究（平台总论+6领域迁移）| 千界花园（CI=unknown）
 - [garden-crosswalk](https://github.com/yimeng2026/garden-crosswalk) — 跨线映射表：数据/判据/失效模式/契约在 27 条线之间的精确对应关系（CI=success）
 - [garden-demo](https://github.com/yimeng2026/garden-demo) — 端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计（CI=success）
+- [garden-device-briefs](https://github.com/yimeng2026/garden-device-briefs) — P1-P6 | 自供能器件专利交底书（公开模板，账号不持权）| 千界花园（CI=unknown）
 - [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) — Auditable offline-first reliability, world-state, evaluation（CI=success）
 - [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=success）
 - [garden-feasibility](https://github.com/yimeng2026/garden-feasibility) — N1 | 24 条线可行性评分矩阵 | 千界花园 N 系（CI=success）
