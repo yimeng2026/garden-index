@@ -70,7 +70,7 @@
 | [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 生态 |  | success | 2026-12-02 | - |
 | [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) | 生态 |  | success | 2026-12-10 | - |
 | [garden-feasibility](https://github.com/yimeng2026/garden-feasibility) | 生态 | 24 条线可行性评分矩阵 | 千界花园 N 系 | success | 2026-12-11 | - |
-| [garden-index](https://github.com/yimeng2026/garden-index) | 生态 | auto-generated catalog | unknown | 2026-12-11 | - |
+| [garden-index](https://github.com/yimeng2026/garden-index) | 生态 | auto-generated catalog | unknown | 2026-12-12 | - |
 | [garden-opendata-test](https://github.com/yimeng2026/garden-opendata-test) | 生态 | 公开数据零模型实测 | 千界花园 N 系 | success | 2026-12-11 | - |
 | [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) | 生态 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座  | success | 2026-12-10 | - |
 | [garden-registry](https://github.com/yimeng2026/garden-registry) | 生态 |  | success | 2026-12-12 | - |
