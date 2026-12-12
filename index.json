@@ -23,7 +23,7 @@
   "series": "生态",
   "description": "可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。",
   "ci": "failure",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-12",
   "patent": "-"
  },
  {
@@ -33,6 +33,15 @@
   "description": "AI 产物复现胶囊：把生成配方、事实源、判据锚点与产物哈希封成可验证、可重放的交付件",
   "ci": "unknown",
   "pushed_at": "2026-12-11",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/bloom-scores",
+  "code": "生态",
+  "series": "生态",
+  "description": "Bloom Scores | 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另存）| 千界花园",
+  "ci": "unknown",
+  "pushed_at": "2026-12-12",
   "patent": "-"
  },
  {
@@ -108,6 +117,15 @@
   "patent": "-"
  },
  {
+  "repo": "yimeng2026/garden-cea",
+  "code": "生态",
+  "series": "生态",
+  "description": "CEA | 受控环境连续流生物制造迁移研究（平台总论+6领域迁移）| 千界花园",
+  "ci": "unknown",
+  "pushed_at": "2026-12-12",
+  "patent": "-"
+ },
+ {
   "repo": "yimeng2026/garden-claimcheck",
   "code": "I2",
   "series": "I",
@@ -141,6 +159,15 @@
   "description": "端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计",
   "ci": "success",
   "pushed_at": "2026-12-11",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-device-briefs",
+  "code": "生态",
+  "series": "生态",
+  "description": "P1-P6 | 自供能器件专利交底书（公开模板，账号不持权）| 千界花园",
+  "ci": "unknown",
+  "pushed_at": "2026-12-12",
   "patent": "-"
  },
  {
@@ -284,7 +311,7 @@
   "series": "H",
   "description": "H9 | 负结果与零模型公开登记库",
   "ci": "failure",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-12",
   "patent": "-"
  },
  {
