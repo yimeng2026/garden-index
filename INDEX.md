@@ -32,13 +32,14 @@
 | [garden-qsafe-edge](https://github.com/yimeng2026/garden-qsafe-edge) | I3 | 量子安全边缘部署决策模型 | 千界花园 I 系 | success | 2026-12-10 | - |
 | [garden-sindy-null](https://github.com/yimeng2026/garden-sindy-null) | I6 | 符号回归（SINDy）的代理数据零模型对照协议 | 千界花园 I 系 | success | 2026-12-10 | - |
 
-## J 系 · 证据纪律横向铺开（5）
+## J 系 · 证据纪律横向铺开（6）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
 | [garden-baserate](https://github.com/yimeng2026/garden-baserate) | J4 | 基率平原检查器（SID-F8 机械化） | 千界花园 J 系 | success | 2026-12-10 | - |
 | [garden-fcf](https://github.com/yimeng2026/garden-fcf) | J5 | 可证伪声明格式（FCF）· 统一 schema | 千界花园 J 系 | success | 2026-12-10 | - |
 | [garden-forecast-null](https://github.com/yimeng2026/garden-forecast-null) | J2 | 预测类主张零模型协议 | 千界花园 J 系 | success | 2026-12-10 | - |
+| [garden-imaging-audit](https://github.com/yimeng2026/garden-imaging-audit) | J6 | 医学影像AI主张可证伪审计协议 | 千界花园 J 系 | success | 2026-12-12 | - |
 | [garden-leakcheck](https://github.com/yimeng2026/garden-leakcheck) | J3 | 数据泄露检查器 | 千界花园 J 系 | success | 2026-12-10 | - |
 | [garden-medfalsify](https://github.com/yimeng2026/garden-medfalsify) | J1 | 医学主张证伪协议（FLORA 模式的医学推广） | 千界花园 J 系 | success | 2026-12-10 | - |
 
@@ -72,7 +73,7 @@
 | [garden-index](https://github.com/yimeng2026/garden-index) | 生态 | auto-generated catalog | unknown | 2026-12-11 | - |
 | [garden-opendata-test](https://github.com/yimeng2026/garden-opendata-test) | 生态 | 公开数据零模型实测 | 千界花园 N 系 | success | 2026-12-11 | - |
 | [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) | 生态 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座  | success | 2026-12-10 | - |
-| [garden-registry](https://github.com/yimeng2026/garden-registry) | 生态 |  | success | 2026-12-11 | - |
+| [garden-registry](https://github.com/yimeng2026/garden-registry) | 生态 |  | success | 2026-12-12 | - |
 | [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) | 生态 |  | success | 2026-12-11 | - |
 | [garden-simulator](https://github.com/yimeng2026/garden-simulator) | 生态 |  | success | 2026-12-11 | - |
 | [garden-templates](https://github.com/yimeng2026/garden-templates) | 生态 |  | success | 2026-12-11 | - |
@@ -90,7 +91,7 @@
 | [sylva-sva](https://github.com/yimeng2026/sylva-sva) | 生态 |  | unknown | 2026-12-11 | - |
 | [sylva-vea](https://github.com/yimeng2026/sylva-vea) | 生态 |  | unknown | 2026-12-11 | - |
 | [toe-verification](https://github.com/yimeng2026/toe-verification) | 生态 |  | unknown | 2026-12-02 | - |
-| [urban-rural-cluster-sim](https://github.com/yimeng2026/urban-rural-cluster-sim) | 生态 |  | success | 2026-12-11 | - |
+| [urban-rural-cluster-sim](https://github.com/yimeng2026/urban-rural-cluster-sim) | 生态 |  | success | 2026-12-12 | - |
 | [yimeng2026](https://github.com/yimeng2026/yimeng2026) | 生态 |  | unknown | 2026-12-11 | - |
 
 ## 生态与工具仓（非研究线）
